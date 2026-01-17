@@ -1,0 +1,17 @@
+{
+	"version": 3,
+	"configurePresets":
+	[
+		{
+			"name": "gcc-arm-toolchain-DEBUG",
+			"displayName": "ARM GCC Build using my Toolchain - DEBUG",
+			"generator": "Unix Makefiles",
+			"binaryDir": "${sourceDir}/build/",
+			"cacheVariables":
+			{
+				"CMAKE_TOOLCHAIN_FILE": "${sourceDir}/toolchain_gcc.cmake",
+				"CMAKE_BUILD_TYPE": "Debug"
+			}
+		}
+	]
+}

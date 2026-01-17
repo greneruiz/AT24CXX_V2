@@ -1,0 +1,31 @@
+{
+	"version": "2.0.0",
+	"projectName": "irq",
+	"configurations":
+	[
+		{
+			"cwd": "${workspaceRoot}",
+			"executable": "${workspaceRoot}/build/eeprom_demo.elf",
+			"name": "Debug with OpenOCD",
+			"request": "launch",
+			"type": "cortex-debug",
+			"servertype": "openocd",
+			//"rtos": "auto",
+			"interface": "swd",
+			"configFiles":
+			[
+				"interface/stlink.cfg",
+				"target/stm32f4x.cfg"
+			],
+			"runToEntryPoint": "main",
+			"showDevDebugOutput": "raw",
+			"svdPath": "${workspaceRoot}/core_stm32",
+			"svdFile": "STM32F401.svd",
+			"liveWatch":
+			{
+				"enabled": true,
+				"samplesPerSecond": 1
+			}
+		}
+	]
+}
