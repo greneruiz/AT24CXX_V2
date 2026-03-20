@@ -52,5 +52,6 @@ SECTIONS
 		. = ALIGN(4);
 		_ebss = .;
 		__bss_end__ = _ebss;
+		_sheap = __bss_end__;
 	}>SRAM
 }

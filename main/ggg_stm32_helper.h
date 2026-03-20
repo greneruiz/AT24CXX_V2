@@ -3,7 +3,7 @@
  *  File Name: ggg_stm32_helper.h
  *  Type     : STM32 C-header
  *  Purpose  : Debug Helper
- *  Version  : 1.2
+ *  Version  : 1.3
  * ===================================================================
  *  Description
  * 		* Debug helper for STM32
@@ -32,6 +32,8 @@
  * 		* Added conv_byte_to_chararr()
  * 	Version/Date : V1.2 / 2025-Dec-22 / G.RUIZ
  * 		* Now uses compile-time pre-processor definitions for STM32
+ *  Version/Date : v1.3 / 2026-Mar-01 / G.RUIZ
+ * 		* Added _sbrk()
  * ===================================================================
  */
 
@@ -507,4 +509,24 @@ void byte_to_hex_chars( uint8_t byte, char result[2] )
     /// Convert nibbles to characters and store them in the result array.
     result[0] = nibble_to_char(( byte >> 4 ) & 0x0F );
     result[1] = nibble_to_char( byte & 0x0F );
+}
+
+
+extern int _sheap;
+
+caddr_t _sbrk( int incr )
+
+{
+    static unsigned char *heap = NULL;
+    unsigned char *prev_heap;
+    
+    if (heap == NULL)	
+	{
+        heap = (unsigned char *) &(_sheap);
+    }
+	
+    prev_heap = heap;
+    heap += incr;
+    
+    return (caddr_t) prev_heap;
 }

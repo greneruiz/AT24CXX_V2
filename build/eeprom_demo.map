@@ -1,0 +1,778 @@
+Archive member included to satisfy reference by file (symbol)
+
+d:/program files/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-exit.o)
+                              d:/program files/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/crt0.o (exit)
+d:/program files/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-impure.o)
+                              d:/program files/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-exit.o) (_global_impure_ptr)
+d:/program files/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-init.o)
+                              d:/program files/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/crt0.o (__libc_init_array)
+d:/program files/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-memset.o)
+                              d:/program files/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/crt0.o (memset)
+d:/program files/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(lib_a-errno.o)
+                              CMakeFiles/eeprom_demo.dir/core_stm32/syscalls.c.obj (__errno)
+
+Discarded input sections
+
+ .text          0x00000000        0x0 d:/program files/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crti.o
+ .data          0x00000000        0x0 d:/program files/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crti.o
+ .bss           0x00000000        0x0 d:/program files/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crti.o
+ .data          0x00000000        0x4 d:/program files/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+ .rodata        0x00000000       0x24 d:/program files/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+ .text          0x00000000       0x7c d:/program files/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/crt0.o
+ .data          0x00000000        0x0 d:/program files/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/crt0.o
+ .bss           0x00000000        0x0 d:/program files/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/crt0.o
+ .ARM.extab     0x00000000        0x0 d:/program files/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/crt0.o
+ .ARM.exidx     0x00000000       0x10 d:/program files/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/crt0.o
+ .ARM.attributes
+                0x00000000       0x1c d:/program files/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/crt0.o
+ .text          0x00000000        0x0 d:/program files/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-exit.o)
+ .data          0x00000000        0x0 d:/program files/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-exit.o)
+ .bss           0x00000000        0x0 d:/program files/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-exit.o)
+ .text.exit     0x00000000       0x28 d:/program files/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-exit.o)
+ .debug_frame   0x00000000       0x28 d:/program files/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-exit.o)
+ .ARM.attributes
+                0x00000000       0x34 d:/program files/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-exit.o)
+ .text          0x00000000        0x0 d:/program files/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-impure.o)
+ .data          0x00000000        0x0 d:/program files/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-impure.o)
+ .bss           0x00000000        0x0 d:/program files/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-impure.o)
+ .data._impure_ptr
+                0x00000000        0x4 d:/program files/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-impure.o)
+ .data.impure_data
+                0x00000000       0x60 d:/program files/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-impure.o)
+ .rodata._global_impure_ptr
+                0x00000000        0x4 d:/program files/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-impure.o)
+ .ARM.attributes
+                0x00000000       0x34 d:/program files/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-impure.o)
+ .text          0x00000000        0x0 d:/program files/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-init.o)
+ .data          0x00000000        0x0 d:/program files/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-init.o)
+ .bss           0x00000000        0x0 d:/program files/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-init.o)
+ .text.__libc_init_array
+                0x00000000       0x48 d:/program files/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-init.o)
+ .debug_frame   0x00000000       0x2c d:/program files/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-init.o)
+ .ARM.attributes
+                0x00000000       0x34 d:/program files/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-init.o)
+ .text          0x00000000        0x0 d:/program files/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-memset.o)
+ .data          0x00000000        0x0 d:/program files/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-memset.o)
+ .bss           0x00000000        0x0 d:/program files/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-memset.o)
+ .text.memset   0x00000000       0x10 d:/program files/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-memset.o)
+ .debug_frame   0x00000000       0x20 d:/program files/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-memset.o)
+ .ARM.attributes
+                0x00000000       0x34 d:/program files/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a(lib_a-memset.o)
+ .text          0x00000000        0x0 CMakeFiles/eeprom_demo.dir/core_stm32/syscalls.c.obj
+ .data          0x00000000        0x0 CMakeFiles/eeprom_demo.dir/core_stm32/syscalls.c.obj
+ .bss           0x00000000        0x0 CMakeFiles/eeprom_demo.dir/core_stm32/syscalls.c.obj
+ .bss.__env     0x00000000        0x4 CMakeFiles/eeprom_demo.dir/core_stm32/syscalls.c.obj
+ .data.environ  0x00000000        0x4 CMakeFiles/eeprom_demo.dir/core_stm32/syscalls.c.obj
+ .text.initialise_monitor_handles
+                0x00000000        0xe CMakeFiles/eeprom_demo.dir/core_stm32/syscalls.c.obj
+ .text._getpid  0x00000000       0x10 CMakeFiles/eeprom_demo.dir/core_stm32/syscalls.c.obj
+ .text._kill    0x00000000       0x20 CMakeFiles/eeprom_demo.dir/core_stm32/syscalls.c.obj
+ .text._exit    0x00000000       0x14 CMakeFiles/eeprom_demo.dir/core_stm32/syscalls.c.obj
+ .text._read    0x00000000       0x3a CMakeFiles/eeprom_demo.dir/core_stm32/syscalls.c.obj
+ .text._write   0x00000000       0x38 CMakeFiles/eeprom_demo.dir/core_stm32/syscalls.c.obj
+ .text._close   0x00000000       0x18 CMakeFiles/eeprom_demo.dir/core_stm32/syscalls.c.obj
+ .text._fstat   0x00000000       0x20 CMakeFiles/eeprom_demo.dir/core_stm32/syscalls.c.obj
+ .text._isatty  0x00000000       0x16 CMakeFiles/eeprom_demo.dir/core_stm32/syscalls.c.obj
+ .text._lseek   0x00000000       0x1a CMakeFiles/eeprom_demo.dir/core_stm32/syscalls.c.obj
+ .text._open    0x00000000       0x1c CMakeFiles/eeprom_demo.dir/core_stm32/syscalls.c.obj
+ .text._wait    0x00000000       0x1e CMakeFiles/eeprom_demo.dir/core_stm32/syscalls.c.obj
+ .text._unlink  0x00000000       0x1e CMakeFiles/eeprom_demo.dir/core_stm32/syscalls.c.obj
+ .text._times   0x00000000       0x18 CMakeFiles/eeprom_demo.dir/core_stm32/syscalls.c.obj
+ .text._stat    0x00000000       0x20 CMakeFiles/eeprom_demo.dir/core_stm32/syscalls.c.obj
+ .text._link    0x00000000       0x20 CMakeFiles/eeprom_demo.dir/core_stm32/syscalls.c.obj
+ .text._fork    0x00000000       0x16 CMakeFiles/eeprom_demo.dir/core_stm32/syscalls.c.obj
+ .text._execve  0x00000000       0x22 CMakeFiles/eeprom_demo.dir/core_stm32/syscalls.c.obj
+ .debug_info    0x00000000      0x6ae CMakeFiles/eeprom_demo.dir/core_stm32/syscalls.c.obj
+ .debug_abbrev  0x00000000      0x17d CMakeFiles/eeprom_demo.dir/core_stm32/syscalls.c.obj
+ .debug_aranges
+                0x00000000       0xa8 CMakeFiles/eeprom_demo.dir/core_stm32/syscalls.c.obj
+ .debug_ranges  0x00000000       0x98 CMakeFiles/eeprom_demo.dir/core_stm32/syscalls.c.obj
+ .debug_line    0x00000000      0x382 CMakeFiles/eeprom_demo.dir/core_stm32/syscalls.c.obj
+ .debug_str     0x00000000      0x3e4 CMakeFiles/eeprom_demo.dir/core_stm32/syscalls.c.obj
+ .comment       0x00000000       0x4a CMakeFiles/eeprom_demo.dir/core_stm32/syscalls.c.obj
+ .debug_frame   0x00000000      0x2ac CMakeFiles/eeprom_demo.dir/core_stm32/syscalls.c.obj
+ .ARM.attributes
+                0x00000000       0x34 CMakeFiles/eeprom_demo.dir/core_stm32/syscalls.c.obj
+ .text          0x00000000        0x0 CMakeFiles/eeprom_demo.dir/stm32_drivers/stm32_i2c.c.obj
+ .data          0x00000000        0x0 CMakeFiles/eeprom_demo.dir/stm32_drivers/stm32_i2c.c.obj
+ .bss           0x00000000        0x0 CMakeFiles/eeprom_demo.dir/stm32_drivers/stm32_i2c.c.obj
+ .text          0x00000000        0x0 CMakeFiles/eeprom_demo.dir/stm32_drivers/stm32_dma.c.obj
+ .data          0x00000000        0x0 CMakeFiles/eeprom_demo.dir/stm32_drivers/stm32_dma.c.obj
+ .bss           0x00000000        0x0 CMakeFiles/eeprom_demo.dir/stm32_drivers/stm32_dma.c.obj
+ .text          0x00000000        0x0 CMakeFiles/eeprom_demo.dir/stm32_drivers/stm32f401xc_startup.c.obj
+ .data          0x00000000        0x0 CMakeFiles/eeprom_demo.dir/stm32_drivers/stm32f401xc_startup.c.obj
+ .bss           0x00000000        0x0 CMakeFiles/eeprom_demo.dir/stm32_drivers/stm32f401xc_startup.c.obj
+ .text          0x00000000        0x0 CMakeFiles/eeprom_demo.dir/g_hal/g_hal_dma.c.obj
+ .data          0x00000000        0x0 CMakeFiles/eeprom_demo.dir/g_hal/g_hal_dma.c.obj
+ .bss           0x00000000        0x0 CMakeFiles/eeprom_demo.dir/g_hal/g_hal_dma.c.obj
+ .text.G_HAL_DMA_RegisterUserCallbackFn
+                0x00000000       0x54 CMakeFiles/eeprom_demo.dir/g_hal/g_hal_dma.c.obj
+ .text.G_HAL_DMA_TX_Half_Done_Callback
+                0x00000000       0x14 CMakeFiles/eeprom_demo.dir/g_hal/g_hal_dma.c.obj
+ .text.G_HAL_DMA_Abort_Callback
+                0x00000000       0x14 CMakeFiles/eeprom_demo.dir/g_hal/g_hal_dma.c.obj
+ .text          0x00000000        0x0 CMakeFiles/eeprom_demo.dir/g_hal/g_hal_i2c.c.obj
+ .data          0x00000000        0x0 CMakeFiles/eeprom_demo.dir/g_hal/g_hal_i2c.c.obj
+ .bss           0x00000000        0x0 CMakeFiles/eeprom_demo.dir/g_hal/g_hal_i2c.c.obj
+ .text.G_HAL_I2C_RegisterUserCallbackFn
+                0x00000000       0x84 CMakeFiles/eeprom_demo.dir/g_hal/g_hal_i2c.c.obj
+ .text          0x00000000        0x0 CMakeFiles/eeprom_demo.dir/g_hal/g_hal_int.c.obj
+ .data          0x00000000        0x0 CMakeFiles/eeprom_demo.dir/g_hal/g_hal_int.c.obj
+ .bss           0x00000000        0x0 CMakeFiles/eeprom_demo.dir/g_hal/g_hal_int.c.obj
+ .text.G_HAL_Disable_Cortex_IRQ
+                0x00000000       0x12 CMakeFiles/eeprom_demo.dir/g_hal/g_hal_int.c.obj
+ .text          0x00000000        0x0 CMakeFiles/eeprom_demo.dir/device_drivers/at24cxx.c.obj
+ .data          0x00000000        0x0 CMakeFiles/eeprom_demo.dir/device_drivers/at24cxx.c.obj
+ .bss           0x00000000        0x0 CMakeFiles/eeprom_demo.dir/device_drivers/at24cxx.c.obj
+ .text          0x00000000        0x0 CMakeFiles/eeprom_demo.dir/main/eeprom_demo.c.obj
+ .data          0x00000000        0x0 CMakeFiles/eeprom_demo.dir/main/eeprom_demo.c.obj
+ .bss           0x00000000        0x0 CMakeFiles/eeprom_demo.dir/main/eeprom_demo.c.obj
+ .text.stm32_led_toggle
+                0x00000000       0x28 CMakeFiles/eeprom_demo.dir/main/eeprom_demo.c.obj
+ .text.stm32_button_pressed
+                0x00000000       0x24 CMakeFiles/eeprom_demo.dir/main/eeprom_demo.c.obj
+ .text._sbrk    0x00000000       0x40 CMakeFiles/eeprom_demo.dir/main/eeprom_demo.c.obj
+ .bss.heap.0    0x00000000        0x4 CMakeFiles/eeprom_demo.dir/main/eeprom_demo.c.obj
+ .text          0x00000000        0x0 d:/program files/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(lib_a-errno.o)
+ .data          0x00000000        0x0 d:/program files/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(lib_a-errno.o)
+ .bss           0x00000000        0x0 d:/program files/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(lib_a-errno.o)
+ .text.__errno  0x00000000        0xc d:/program files/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(lib_a-errno.o)
+ .debug_frame   0x00000000       0x20 d:/program files/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(lib_a-errno.o)
+ .ARM.attributes
+                0x00000000       0x34 d:/program files/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a(lib_a-errno.o)
+ .text          0x00000000        0x0 d:/program files/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtend.o
+ .data          0x00000000        0x0 d:/program files/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtend.o
+ .bss           0x00000000        0x0 d:/program files/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtend.o
+ .rodata        0x00000000       0x24 d:/program files/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtend.o
+ .eh_frame      0x00000000        0x4 d:/program files/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtend.o
+ .ARM.attributes
+                0x00000000       0x34 d:/program files/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtend.o
+ .text          0x00000000        0x0 d:/program files/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtn.o
+ .data          0x00000000        0x0 d:/program files/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtn.o
+ .bss           0x00000000        0x0 d:/program files/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtn.o
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+FLASH            0x08000000         0x00040000         xr
+SRAM             0x20000000         0x00010000         xrw
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD d:/program files/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crti.o
+LOAD d:/program files/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+LOAD d:/program files/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard/crt0.o
+START GROUP
+LOAD d:/program files/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a
+LOAD d:/program files/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a
+END GROUP
+LOAD CMakeFiles/eeprom_demo.dir/core_stm32/syscalls.c.obj
+LOAD CMakeFiles/eeprom_demo.dir/stm32_drivers/stm32_i2c.c.obj
+LOAD CMakeFiles/eeprom_demo.dir/stm32_drivers/stm32_dma.c.obj
+LOAD CMakeFiles/eeprom_demo.dir/stm32_drivers/stm32f401xc_startup.c.obj
+LOAD CMakeFiles/eeprom_demo.dir/g_hal/g_hal_dma.c.obj
+LOAD CMakeFiles/eeprom_demo.dir/g_hal/g_hal_i2c.c.obj
+LOAD CMakeFiles/eeprom_demo.dir/g_hal/g_hal_int.c.obj
+LOAD CMakeFiles/eeprom_demo.dir/device_drivers/at24cxx.c.obj
+LOAD CMakeFiles/eeprom_demo.dir/main/eeprom_demo.c.obj
+START GROUP
+LOAD d:/program files/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard\libgcc.a
+LOAD d:/program files/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg_nano.a
+LOAD d:/program files/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a
+END GROUP
+START GROUP
+LOAD d:/program files/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard\libgcc.a
+LOAD d:/program files/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a
+LOAD d:/program files/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libnosys.a
+END GROUP
+START GROUP
+LOAD d:/program files/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard\libgcc.a
+LOAD d:/program files/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libc_nano.a
+LOAD d:/program files/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libnosys.a
+END GROUP
+LOAD d:/program files/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtend.o
+LOAD d:/program files/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtn.o
+                0x20010000                _estack = (ORIGIN (SRAM) + LENGTH (SRAM))
+                0x00000100                __max_heap_size = 0x100
+                0x000049ff                __max_stack_size = 0x49ff
+
+.text           0x08000000     0x3a74
+                0x08000000                . = ALIGN (0x4)
+ *(.isr_vector_tbl)
+ .isr_vector_tbl
+                0x08000000      0x194 CMakeFiles/eeprom_demo.dir/stm32_drivers/stm32f401xc_startup.c.obj
+                0x08000000                vector_tbl
+ *(.text)
+ .text          0x08000194       0x40 d:/program files/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+ *(.text.*)
+ .text.__NVIC_EnableIRQ
+                0x080001d4       0x3c CMakeFiles/eeprom_demo.dir/stm32_drivers/stm32_i2c.c.obj
+ .text.__NVIC_DisableIRQ
+                0x08000210       0x48 CMakeFiles/eeprom_demo.dir/stm32_drivers/stm32_i2c.c.obj
+ .text.__NVIC_SetPriority
+                0x08000258       0x54 CMakeFiles/eeprom_demo.dir/stm32_drivers/stm32_i2c.c.obj
+ .text.stm32_i2c_initialize
+                0x080002ac       0xe0 CMakeFiles/eeprom_demo.dir/stm32_drivers/stm32_i2c.c.obj
+                0x080002ac                stm32_i2c_initialize
+ .text.stm32_i2c_start
+                0x0800038c       0x68 CMakeFiles/eeprom_demo.dir/stm32_drivers/stm32_i2c.c.obj
+                0x0800038c                stm32_i2c_start
+ .text.stm32_i2c_stop
+                0x080003f4       0x60 CMakeFiles/eeprom_demo.dir/stm32_drivers/stm32_i2c.c.obj
+                0x080003f4                stm32_i2c_stop
+ .text.stm32_i2c_send_bytes
+                0x08000454       0x8c CMakeFiles/eeprom_demo.dir/stm32_drivers/stm32_i2c.c.obj
+                0x08000454                stm32_i2c_send_bytes
+ .text.stm32_i2c_send
+                0x080004e0      0x114 CMakeFiles/eeprom_demo.dir/stm32_drivers/stm32_i2c.c.obj
+                0x080004e0                stm32_i2c_send
+ .text.stm32_i2c_receive
+                0x080005f4      0x1f4 CMakeFiles/eeprom_demo.dir/stm32_drivers/stm32_i2c.c.obj
+                0x080005f4                stm32_i2c_receive
+ .text.stm32_i2c_sequential
+                0x080007e8       0x1c CMakeFiles/eeprom_demo.dir/stm32_drivers/stm32_i2c.c.obj
+                0x080007e8                stm32_i2c_sequential
+ .text.stm32_i2c_send_nb
+                0x08000804       0x84 CMakeFiles/eeprom_demo.dir/stm32_drivers/stm32_i2c.c.obj
+                0x08000804                stm32_i2c_send_nb
+ .text.stm32_i2c_receive_nb
+                0x08000888       0x84 CMakeFiles/eeprom_demo.dir/stm32_drivers/stm32_i2c.c.obj
+                0x08000888                stm32_i2c_receive_nb
+ .text.stm32_i2c_sequential_nb
+                0x0800090c       0x98 CMakeFiles/eeprom_demo.dir/stm32_drivers/stm32_i2c.c.obj
+                0x0800090c                stm32_i2c_sequential_nb
+ .text.stm32_i2c_dma_completion_callback
+                0x080009a4       0xa0 CMakeFiles/eeprom_demo.dir/stm32_drivers/stm32_i2c.c.obj
+                0x080009a4                stm32_i2c_dma_completion_callback
+ .text.stm32_i2c_dma_error_callback
+                0x08000a44       0x80 CMakeFiles/eeprom_demo.dir/stm32_drivers/stm32_i2c.c.obj
+                0x08000a44                stm32_i2c_dma_error_callback
+ .text.stm32_i2c_begin_dma
+                0x08000ac4      0x1b8 CMakeFiles/eeprom_demo.dir/stm32_drivers/stm32_i2c.c.obj
+                0x08000ac4                stm32_i2c_begin_dma
+ .text.STM32_I2C_State_Start_Detected
+                0x08000c7c       0x5c CMakeFiles/eeprom_demo.dir/stm32_drivers/stm32_i2c.c.obj
+ .text.STM32_I2C_State_Address_Sent
+                0x08000cd8       0x4a CMakeFiles/eeprom_demo.dir/stm32_drivers/stm32_i2c.c.obj
+ .text.STM32_I2C_State_Byte_Transfer_Finished
+                0x08000d22      0x110 CMakeFiles/eeprom_demo.dir/stm32_drivers/stm32_i2c.c.obj
+ .text.STM32_I2C_State_Transmit_Buffer_Empty
+                0x08000e32       0x56 CMakeFiles/eeprom_demo.dir/stm32_drivers/stm32_i2c.c.obj
+ .text.STM32_I2C_State_Receive_Buffer_Not_Empty
+                0x08000e88       0xb4 CMakeFiles/eeprom_demo.dir/stm32_drivers/stm32_i2c.c.obj
+ .text.STM32_I2C_EventIRQ_FSM
+                0x08000f3c      0x114 CMakeFiles/eeprom_demo.dir/stm32_drivers/stm32_i2c.c.obj
+                0x08000f3c                STM32_I2C_EventIRQ_FSM
+ .text.STM32_I2C_ErrorIRQ_FSM
+                0x08001050       0xfc CMakeFiles/eeprom_demo.dir/stm32_drivers/stm32_i2c.c.obj
+                0x08001050                STM32_I2C_ErrorIRQ_FSM
+ .text.stm32_i2c_irq_status
+                0x0800114c       0x24 CMakeFiles/eeprom_demo.dir/stm32_drivers/stm32_i2c.c.obj
+                0x0800114c                stm32_i2c_irq_status
+ .text.stm32_i2c_config
+                0x08001170       0xce CMakeFiles/eeprom_demo.dir/stm32_drivers/stm32_i2c.c.obj
+ *fill*         0x0800123e        0x2 
+ .text.stm32_i2c_config_rcc
+                0x08001240       0x9c CMakeFiles/eeprom_demo.dir/stm32_drivers/stm32_i2c.c.obj
+ .text.stm32_i2c_config_pins
+                0x080012dc      0x1b8 CMakeFiles/eeprom_demo.dir/stm32_drivers/stm32_i2c.c.obj
+ .text.get_i2c_event_irq
+                0x08001494       0x38 CMakeFiles/eeprom_demo.dir/stm32_drivers/stm32_i2c.c.obj
+ .text.get_i2c_error_irq
+                0x080014cc       0x38 CMakeFiles/eeprom_demo.dir/stm32_drivers/stm32_i2c.c.obj
+ .text.__NVIC_EnableIRQ
+                0x08001504       0x3c CMakeFiles/eeprom_demo.dir/stm32_drivers/stm32_dma.c.obj
+ .text.__NVIC_DisableIRQ
+                0x08001540       0x48 CMakeFiles/eeprom_demo.dir/stm32_drivers/stm32_dma.c.obj
+ .text.__NVIC_SetPriority
+                0x08001588       0x54 CMakeFiles/eeprom_demo.dir/stm32_drivers/stm32_dma.c.obj
+ .text.get_dma_event_irq
+                0x080015dc       0xf4 CMakeFiles/eeprom_demo.dir/stm32_drivers/stm32_dma.c.obj
+ .text.stm32_dma_enable_rcc
+                0x080016d0       0x54 CMakeFiles/eeprom_demo.dir/stm32_drivers/stm32_dma.c.obj
+ .text.stm32_dma_check_interrupts
+                0x08001724      0x150 CMakeFiles/eeprom_demo.dir/stm32_drivers/stm32_dma.c.obj
+ .text.stm32_dma_chan_clear_this_interrupt
+                0x08001874      0x160 CMakeFiles/eeprom_demo.dir/stm32_drivers/stm32_dma.c.obj
+ .text.stm32_dma_chan_clear_all_interrupts
+                0x080019d4       0xfc CMakeFiles/eeprom_demo.dir/stm32_drivers/stm32_dma.c.obj
+ .text.stm32_dma_config
+                0x08001ad0       0xf6 CMakeFiles/eeprom_demo.dir/stm32_drivers/stm32_dma.c.obj
+ *fill*         0x08001bc6        0x2 
+ .text.stm32_dma_initialize
+                0x08001bc8      0x1ac CMakeFiles/eeprom_demo.dir/stm32_drivers/stm32_dma.c.obj
+                0x08001bc8                stm32_dma_initialize
+ .text.stm32_dma_arm
+                0x08001d74       0x52 CMakeFiles/eeprom_demo.dir/stm32_drivers/stm32_dma.c.obj
+ .text.stm32_dma_disarm
+                0x08001dc6       0x52 CMakeFiles/eeprom_demo.dir/stm32_drivers/stm32_dma.c.obj
+                0x08001dc6                stm32_dma_disarm
+ .text.stm32_start_dma_transaction
+                0x08001e18       0x7c CMakeFiles/eeprom_demo.dir/stm32_drivers/stm32_dma.c.obj
+                0x08001e18                stm32_start_dma_transaction
+ .text.stm32_dma_irq_status
+                0x08001e94       0x24 CMakeFiles/eeprom_demo.dir/stm32_drivers/stm32_dma.c.obj
+                0x08001e94                stm32_dma_irq_status
+ .text.STM32_DMA_EventIRQ_FSM
+                0x08001eb8       0xb6 CMakeFiles/eeprom_demo.dir/stm32_drivers/stm32_dma.c.obj
+                0x08001eb8                STM32_DMA_EventIRQ_FSM
+ .text.Default_Handler
+                0x08001f6e        0x6 CMakeFiles/eeprom_demo.dir/stm32_drivers/stm32f401xc_startup.c.obj
+                0x08001f6e                RTC_WKUP_Handler
+                0x08001f6e                FLASH_Handler
+                0x08001f6e                SVCall_Handler
+                0x08001f6e                DMA2_Stream7_Handler
+                0x08001f6e                Systick_Handler
+                0x08001f6e                HardFault_Handler
+                0x08001f6e                DMA2_Stream3_Handler
+                0x08001f6e                PendSV_Handler
+                0x08001f6e                NMI_Handler
+                0x08001f6e                EXTI15_10_Handler
+                0x08001f6e                ADC_Handler
+                0x08001f6e                TAMP_STAMP_Handler
+                0x08001f6e                I2C3_ER_Handler
+                0x08001f6e                WWDG_Handler
+                0x08001f6e                EXTI4_Handler
+                0x08001f6e                I2C3_EV_Handler
+                0x08001f6e                DMA1_Stream1_Handler
+                0x08001f6e                DMA2_Stream4_Handler
+                0x08001f6e                DMA1_Stream7_Handler
+                0x08001f6e                OTG_FS_Handler
+                0x08001f6e                TIM1_BRK_TIM9_Handler
+                0x08001f6e                DMA1_Stream3_Handler
+                0x08001f6e                UsageFault_Handler
+                0x08001f6e                TIM1_UP_TIM10_Handler
+                0x08001f6e                TIM1_CC_Handler
+                0x08001f6e                I2C2_ER_Handler
+                0x08001f6e                USART6_Handler
+                0x08001f6e                DMA1_Stream0_Handler
+                0x08001f6e                EXTI1_Handler
+                0x08001f6e                EXTI3_Handler
+                0x08001f6e                EXTI2_Handler
+                0x08001f6e                EXTI9_5_Handler
+                0x08001f6e                TIM2_Handler
+                0x08001f6e                USART1_Handler
+                0x08001f6e                TIM3_Handler
+                0x08001f6e                DMA2_Stream6_Handler
+                0x08001f6e                Default_Handler
+                0x08001f6e                TIM1_TRG_COM_TIM11_Handler
+                0x08001f6e                RTC_Alarm_Handler
+                0x08001f6e                TIM4_Handler
+                0x08001f6e                SPI2_Handler
+                0x08001f6e                DMA2_Stream1_Handler
+                0x08001f6e                DMA1_Stream2_Handler
+                0x08001f6e                MemManage_Handler
+                0x08001f6e                EXTI0_Handler
+                0x08001f6e                DMA2_Stream5_Handler
+                0x08001f6e                SDIO_Handler
+                0x08001f6e                USART2_Handler
+                0x08001f6e                SPI1_Handler
+                0x08001f6e                I2C2_EV_Handler
+                0x08001f6e                DMA2_Stream2_Handler
+                0x08001f6e                SPI3_Handler
+                0x08001f6e                DMA2_Stream0_Handler
+                0x08001f6e                RCC_Handler
+                0x08001f6e                PVD_Handler
+                0x08001f6e                TIM5_Handler
+                0x08001f6e                FPU_Handler
+                0x08001f6e                BusFault_Handler
+                0x08001f6e                DMA1_Stream4_Handler
+                0x08001f6e                DebugMonitor_Handler
+                0x08001f6e                OTG_FS_WKUP_Handler
+                0x08001f6e                SPI4_Handler
+ .text.Reset_Handler
+                0x08001f74       0x84 CMakeFiles/eeprom_demo.dir/stm32_drivers/stm32f401xc_startup.c.obj
+                0x08001f74                Reset_Handler
+ .text.G_HAL_InitializeDMAHandle
+                0x08001ff8       0x54 CMakeFiles/eeprom_demo.dir/g_hal/g_hal_dma.c.obj
+                0x08001ff8                G_HAL_InitializeDMAHandle
+ .text.g_hal_dma_initialize
+                0x0800204c       0x20 CMakeFiles/eeprom_demo.dir/g_hal/g_hal_dma.c.obj
+                0x0800204c                g_hal_dma_initialize
+ .text.g_hal_dma_start
+                0x0800206c       0x28 CMakeFiles/eeprom_demo.dir/g_hal/g_hal_dma.c.obj
+                0x0800206c                g_hal_dma_start
+ .text.g_hal_dma_irq_status
+                0x08002094       0x18 CMakeFiles/eeprom_demo.dir/g_hal/g_hal_dma.c.obj
+                0x08002094                g_hal_dma_irq_status
+ .text.G_HAL_DMA_Event_IRQ
+                0x080020ac       0x16 CMakeFiles/eeprom_demo.dir/g_hal/g_hal_dma.c.obj
+                0x080020ac                G_HAL_DMA_Event_IRQ
+ .text.g_hal_dma_disarm
+                0x080020c2       0x16 CMakeFiles/eeprom_demo.dir/g_hal/g_hal_dma.c.obj
+                0x080020c2                g_hal_dma_disarm
+ .text.G_HAL_DMA_Transfer_Done_Callback
+                0x080020d8       0x14 CMakeFiles/eeprom_demo.dir/g_hal/g_hal_dma.c.obj
+                0x080020d8                G_HAL_DMA_Transfer_Done_Callback
+ .text.G_HAL_DMA_Error_Callback
+                0x080020ec       0x14 CMakeFiles/eeprom_demo.dir/g_hal/g_hal_dma.c.obj
+                0x080020ec                G_HAL_DMA_Error_Callback
+ .text.G_HAL_InitializeI2CHandle
+                0x08002100       0xec CMakeFiles/eeprom_demo.dir/g_hal/g_hal_i2c.c.obj
+                0x08002100                G_HAL_InitializeI2CHandle
+ .text.G_HAL_I2C_Assign_DMA
+                0x080021ec       0x4c CMakeFiles/eeprom_demo.dir/g_hal/g_hal_i2c.c.obj
+                0x080021ec                G_HAL_I2C_Assign_DMA
+ .text.g_hal_i2c_initialize
+                0x08002238       0x1a CMakeFiles/eeprom_demo.dir/g_hal/g_hal_i2c.c.obj
+                0x08002238                g_hal_i2c_initialize
+ .text.g_hal_i2c_start
+                0x08002252       0x16 CMakeFiles/eeprom_demo.dir/g_hal/g_hal_i2c.c.obj
+                0x08002252                g_hal_i2c_start
+ .text.g_hal_i2c_stop
+                0x08002268       0x16 CMakeFiles/eeprom_demo.dir/g_hal/g_hal_i2c.c.obj
+                0x08002268                g_hal_i2c_stop
+ .text.g_hal_i2c_send
+                0x0800227e       0x38 CMakeFiles/eeprom_demo.dir/g_hal/g_hal_i2c.c.obj
+                0x0800227e                g_hal_i2c_send
+ .text.g_hal_i2c_receive
+                0x080022b6       0x2e CMakeFiles/eeprom_demo.dir/g_hal/g_hal_i2c.c.obj
+                0x080022b6                g_hal_i2c_receive
+ .text.g_hal_i2c_send_bytes
+                0x080022e4       0x34 CMakeFiles/eeprom_demo.dir/g_hal/g_hal_i2c.c.obj
+                0x080022e4                g_hal_i2c_send_bytes
+ .text.g_hal_i2c_sequential
+                0x08002318       0x40 CMakeFiles/eeprom_demo.dir/g_hal/g_hal_i2c.c.obj
+                0x08002318                g_hal_i2c_sequential
+ .text.g_hal_i2c_send_nb
+                0x08002358       0x38 CMakeFiles/eeprom_demo.dir/g_hal/g_hal_i2c.c.obj
+                0x08002358                g_hal_i2c_send_nb
+ .text.g_hal_i2c_receive_nb
+                0x08002390       0x2e CMakeFiles/eeprom_demo.dir/g_hal/g_hal_i2c.c.obj
+                0x08002390                g_hal_i2c_receive_nb
+ .text.g_hal_i2c_sequential_nb
+                0x080023be       0x40 CMakeFiles/eeprom_demo.dir/g_hal/g_hal_i2c.c.obj
+                0x080023be                g_hal_i2c_sequential_nb
+ .text.g_hal_i2c_setup_dma_handles
+                0x080023fe       0x24 CMakeFiles/eeprom_demo.dir/g_hal/g_hal_i2c.c.obj
+                0x080023fe                g_hal_i2c_setup_dma_handles
+ .text.g_hal_i2c_send_dma
+                0x08002422       0x44 CMakeFiles/eeprom_demo.dir/g_hal/g_hal_i2c.c.obj
+                0x08002422                g_hal_i2c_send_dma
+ .text.g_hal_i2c_receive_dma
+                0x08002466       0x44 CMakeFiles/eeprom_demo.dir/g_hal/g_hal_i2c.c.obj
+                0x08002466                g_hal_i2c_receive_dma
+ .text.g_hal_i2c_irq_status
+                0x080024aa       0x18 CMakeFiles/eeprom_demo.dir/g_hal/g_hal_i2c.c.obj
+                0x080024aa                g_hal_i2c_irq_status
+ .text.G_HAL_I2C_Event_IRQ
+                0x080024c2       0x16 CMakeFiles/eeprom_demo.dir/g_hal/g_hal_i2c.c.obj
+                0x080024c2                G_HAL_I2C_Event_IRQ
+ .text.G_HAL_I2C_Error_IRQ
+                0x080024d8       0x16 CMakeFiles/eeprom_demo.dir/g_hal/g_hal_i2c.c.obj
+                0x080024d8                G_HAL_I2C_Error_IRQ
+ .text.G_HAL_I2C_Master_TX_Done_Callback
+                0x080024ee       0x14 CMakeFiles/eeprom_demo.dir/g_hal/g_hal_i2c.c.obj
+                0x080024ee                G_HAL_I2C_Master_TX_Done_Callback
+ .text.G_HAL_I2C_Master_RX_Done_Callback
+                0x08002502       0x14 CMakeFiles/eeprom_demo.dir/g_hal/g_hal_i2c.c.obj
+                0x08002502                G_HAL_I2C_Master_RX_Done_Callback
+ .text.G_HAL_I2C_Addr_Callback
+                0x08002516       0x14 CMakeFiles/eeprom_demo.dir/g_hal/g_hal_i2c.c.obj
+                0x08002516                G_HAL_I2C_Addr_Callback
+ .text.G_HAL_I2C_Abort_Callback
+                0x0800252a       0x14 CMakeFiles/eeprom_demo.dir/g_hal/g_hal_i2c.c.obj
+                0x0800252a                G_HAL_I2C_Abort_Callback
+ .text.G_HAL_I2C_Error_Callback
+                0x0800253e       0x14 CMakeFiles/eeprom_demo.dir/g_hal/g_hal_i2c.c.obj
+                0x0800253e                G_HAL_I2C_Error_Callback
+ .text.G_HAL_Enable_Cortex_IRQ
+                0x08002552       0x12 CMakeFiles/eeprom_demo.dir/g_hal/g_hal_int.c.obj
+                0x08002552                G_HAL_Enable_Cortex_IRQ
+ .text.InitializeEEPROM
+                0x08002564       0xb4 CMakeFiles/eeprom_demo.dir/device_drivers/at24cxx.c.obj
+                0x08002564                InitializeEEPROM
+ .text.eeprom_send_memory_address
+                0x08002618       0x54 CMakeFiles/eeprom_demo.dir/device_drivers/at24cxx.c.obj
+ .text.eeprom_write
+                0x0800266c       0x58 CMakeFiles/eeprom_demo.dir/device_drivers/at24cxx.c.obj
+                0x0800266c                eeprom_write
+ .text.eeprom_read
+                0x080026c4       0x68 CMakeFiles/eeprom_demo.dir/device_drivers/at24cxx.c.obj
+                0x080026c4                eeprom_read
+ .text.eeprom_read_seq
+                0x0800272c       0x76 CMakeFiles/eeprom_demo.dir/device_drivers/at24cxx.c.obj
+                0x0800272c                eeprom_read_seq
+ .text.eeprom_write_nb
+                0x080027a2       0xd4 CMakeFiles/eeprom_demo.dir/device_drivers/at24cxx.c.obj
+                0x080027a2                eeprom_write_nb
+ .text.eeprom_send_memory_address_nb
+                0x08002876       0x6a CMakeFiles/eeprom_demo.dir/device_drivers/at24cxx.c.obj
+                0x08002876                eeprom_send_memory_address_nb
+ .text.eeprom_read_nb
+                0x080028e0       0x42 CMakeFiles/eeprom_demo.dir/device_drivers/at24cxx.c.obj
+                0x080028e0                eeprom_read_nb
+ .text.eeprom_read_seq_nb
+                0x08002922       0x84 CMakeFiles/eeprom_demo.dir/device_drivers/at24cxx.c.obj
+                0x08002922                eeprom_read_seq_nb
+ .text.eeprom_check_i2c_status
+                0x080029a6       0x1a CMakeFiles/eeprom_demo.dir/device_drivers/at24cxx.c.obj
+                0x080029a6                eeprom_check_i2c_status
+ .text.eeprom_write_dma
+                0x080029c0       0xe4 CMakeFiles/eeprom_demo.dir/device_drivers/at24cxx.c.obj
+                0x080029c0                eeprom_write_dma
+ .text.eeprom_read_dma
+                0x08002aa4       0x54 CMakeFiles/eeprom_demo.dir/device_drivers/at24cxx.c.obj
+                0x08002aa4                eeprom_read_dma
+ .text.stm32_init_led_and_button
+                0x08002af8       0x48 CMakeFiles/eeprom_demo.dir/main/eeprom_demo.c.obj
+                0x08002af8                stm32_init_led_and_button
+ .text.stm32_led_set
+                0x08002b40       0x3c CMakeFiles/eeprom_demo.dir/main/eeprom_demo.c.obj
+                0x08002b40                stm32_led_set
+ .text.stm32_init_delay
+                0x08002b7c       0x6c CMakeFiles/eeprom_demo.dir/main/eeprom_demo.c.obj
+ .text.stm32_wait_delay
+                0x08002be8       0x30 CMakeFiles/eeprom_demo.dir/main/eeprom_demo.c.obj
+ .text.stm32_set_and_wait_ms
+                0x08002c18       0x58 CMakeFiles/eeprom_demo.dir/main/eeprom_demo.c.obj
+                0x08002c18                stm32_set_and_wait_ms
+ .text.stm32_set_mcu_clk_to_hse
+                0x08002c70       0xb0 CMakeFiles/eeprom_demo.dir/main/eeprom_demo.c.obj
+                0x08002c70                stm32_set_mcu_clk_to_hse
+ .text.stm32_init_sw_uart
+                0x08002d20       0xb4 CMakeFiles/eeprom_demo.dir/main/eeprom_demo.c.obj
+                0x08002d20                stm32_init_sw_uart
+ .text.stm32_uart_write
+                0x08002dd4       0x30 CMakeFiles/eeprom_demo.dir/main/eeprom_demo.c.obj
+ .text.__io_putchar
+                0x08002e04       0x1c CMakeFiles/eeprom_demo.dir/main/eeprom_demo.c.obj
+                0x08002e04                __io_putchar
+ .text.puts     0x08002e20       0x38 CMakeFiles/eeprom_demo.dir/main/eeprom_demo.c.obj
+                0x08002e20                puts
+ .text.nibble_to_char
+                0x08002e58       0x2a CMakeFiles/eeprom_demo.dir/main/eeprom_demo.c.obj
+ .text.byte_to_hex_chars
+                0x08002e82       0x3e CMakeFiles/eeprom_demo.dir/main/eeprom_demo.c.obj
+                0x08002e82                byte_to_hex_chars
+ .text.test_rand_byte
+                0x08002ec0      0x16c CMakeFiles/eeprom_demo.dir/main/eeprom_demo.c.obj
+                0x08002ec0                test_rand_byte
+ .text.test_current_byte
+                0x0800302c      0x1f0 CMakeFiles/eeprom_demo.dir/main/eeprom_demo.c.obj
+                0x0800302c                test_current_byte
+ .text.test_page
+                0x0800321c      0x1f8 CMakeFiles/eeprom_demo.dir/main/eeprom_demo.c.obj
+                0x0800321c                test_page
+ .text.test_rand_2bytes
+                0x08003414      0x1a8 CMakeFiles/eeprom_demo.dir/main/eeprom_demo.c.obj
+                0x08003414                test_rand_2bytes
+ .text.test_page_sequential
+                0x080035bc      0x13e CMakeFiles/eeprom_demo.dir/main/eeprom_demo.c.obj
+                0x080035bc                test_page_sequential
+ .text.test_dma_send
+                0x080036fa       0xec CMakeFiles/eeprom_demo.dir/main/eeprom_demo.c.obj
+                0x080036fa                test_dma_send
+ *fill*         0x080037e6        0x2 
+ .text.main     0x080037e8      0x19c CMakeFiles/eeprom_demo.dir/main/eeprom_demo.c.obj
+                0x080037e8                main
+ .text.I2C1_EV_Handler
+                0x08003984       0x14 CMakeFiles/eeprom_demo.dir/main/eeprom_demo.c.obj
+                0x08003984                I2C1_EV_Handler
+ .text.I2C1_ER_Handler
+                0x08003998       0x14 CMakeFiles/eeprom_demo.dir/main/eeprom_demo.c.obj
+                0x08003998                I2C1_ER_Handler
+ .text.DMA1_Stream6_Handler
+                0x080039ac       0x14 CMakeFiles/eeprom_demo.dir/main/eeprom_demo.c.obj
+                0x080039ac                DMA1_Stream6_Handler
+ .text.DMA1_Stream5_Handler
+                0x080039c0       0x14 CMakeFiles/eeprom_demo.dir/main/eeprom_demo.c.obj
+                0x080039c0                DMA1_Stream5_Handler
+ *(.rodata)
+ .rodata        0x080039d4       0x86 CMakeFiles/eeprom_demo.dir/main/eeprom_demo.c.obj
+ *(.rodata.*)
+ *(.init)
+ *fill*         0x08003a5a        0x2 
+ .init          0x08003a5c        0x4 d:/program files/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crti.o
+                0x08003a5c                _init
+ .init          0x08003a60        0x8 d:/program files/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtn.o
+ *(.fini)
+ .fini          0x08003a68        0x4 d:/program files/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crti.o
+                0x08003a68                _fini
+ .fini          0x08003a6c        0x8 d:/program files/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtn.o
+ *(.eh_frame)
+ .eh_frame      0x08003a74        0x0 d:/program files/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+ *(.ARM.exidx)
+                0x08003a74                . = ALIGN (0x4)
+                0x08003a74                _etext = .
+                0x08003a74                _sidata = LOADADDR (.data)
+
+.glue_7         0x08003a74        0x0
+ .glue_7        0x08003a74        0x0 linker stubs
+
+.glue_7t        0x08003a74        0x0
+ .glue_7t       0x08003a74        0x0 linker stubs
+
+.vfp11_veneer   0x08003a74        0x0
+ .vfp11_veneer  0x08003a74        0x0 linker stubs
+
+.v4_bx          0x08003a74        0x0
+ .v4_bx         0x08003a74        0x0 linker stubs
+
+.iplt           0x08003a74        0x0
+ .iplt          0x08003a74        0x0 d:/program files/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+
+.rel.dyn        0x08003a74        0x0
+ .rel.iplt      0x08003a74        0x0 d:/program files/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+
+.data           0x20000000        0x8 load address 0x08003a74
+                0x20000000                . = ALIGN (0x4)
+                0x20000000                _sdata = .
+ *(.data)
+ *(.data.*)
+ *(.init_array)
+ .init_array    0x20000000        0x4 d:/program files/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+ *(.fini_array)
+ .fini_array    0x20000004        0x4 d:/program files/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+                0x20000008                . = ALIGN (0x4)
+                0x20000008                _edata = .
+
+.igot.plt       0x20000008        0x0 load address 0x08003a7c
+ .igot.plt      0x20000008        0x0 d:/program files/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+
+.bss            0x20000008      0x138 load address 0x08003a7c
+                0x20000008                . = ALIGN (0x4)
+                0x20000008                _sbss = .
+                0x20000008                __bss_start__ = _sbss
+ *(.bss)
+ .bss           0x20000008       0x1c d:/program files/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+ *(.bss.*)
+ .bss.i2c       0x20000024       0x68 CMakeFiles/eeprom_demo.dir/main/eeprom_demo.c.obj
+                0x20000024                i2c
+ .bss.i2c_txdma
+                0x2000008c       0x30 CMakeFiles/eeprom_demo.dir/main/eeprom_demo.c.obj
+                0x2000008c                i2c_txdma
+ .bss.i2c_rxdma
+                0x200000bc       0x30 CMakeFiles/eeprom_demo.dir/main/eeprom_demo.c.obj
+                0x200000bc                i2c_rxdma
+ .bss.eeprom    0x200000ec       0x54 CMakeFiles/eeprom_demo.dir/main/eeprom_demo.c.obj
+                0x200000ec                eeprom
+                0x20000140                . = ALIGN (0x4)
+                0x20000140                _ebss = .
+                0x20000140                __bss_end__ = _ebss
+                0x20000140                _sheap = __bss_end__
+OUTPUT(eeprom_demo.elf elf32-littlearm)
+LOAD linker stubs
+
+.ARM.attributes
+                0x00000000       0x30
+ .ARM.attributes
+                0x00000000       0x1e d:/program files/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crti.o
+ .ARM.attributes
+                0x0000001e       0x34 d:/program files/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+ .ARM.attributes
+                0x00000052       0x34 CMakeFiles/eeprom_demo.dir/stm32_drivers/stm32_i2c.c.obj
+ .ARM.attributes
+                0x00000086       0x34 CMakeFiles/eeprom_demo.dir/stm32_drivers/stm32_dma.c.obj
+ .ARM.attributes
+                0x000000ba       0x34 CMakeFiles/eeprom_demo.dir/stm32_drivers/stm32f401xc_startup.c.obj
+ .ARM.attributes
+                0x000000ee       0x34 CMakeFiles/eeprom_demo.dir/g_hal/g_hal_dma.c.obj
+ .ARM.attributes
+                0x00000122       0x34 CMakeFiles/eeprom_demo.dir/g_hal/g_hal_i2c.c.obj
+ .ARM.attributes
+                0x00000156       0x34 CMakeFiles/eeprom_demo.dir/g_hal/g_hal_int.c.obj
+ .ARM.attributes
+                0x0000018a       0x34 CMakeFiles/eeprom_demo.dir/device_drivers/at24cxx.c.obj
+ .ARM.attributes
+                0x000001be       0x34 CMakeFiles/eeprom_demo.dir/main/eeprom_demo.c.obj
+ .ARM.attributes
+                0x000001f2       0x1e d:/program files/gnu arm embedded toolchain/10 2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v7e-m+fp/hard/crtn.o
+
+.comment        0x00000000       0x49
+ .comment       0x00000000       0x49 CMakeFiles/eeprom_demo.dir/stm32_drivers/stm32_i2c.c.obj
+                                 0x4a (size before relaxing)
+ .comment       0x00000049       0x4a CMakeFiles/eeprom_demo.dir/stm32_drivers/stm32_dma.c.obj
+ .comment       0x00000049       0x4a CMakeFiles/eeprom_demo.dir/stm32_drivers/stm32f401xc_startup.c.obj
+ .comment       0x00000049       0x4a CMakeFiles/eeprom_demo.dir/g_hal/g_hal_dma.c.obj
+ .comment       0x00000049       0x4a CMakeFiles/eeprom_demo.dir/g_hal/g_hal_i2c.c.obj
+ .comment       0x00000049       0x4a CMakeFiles/eeprom_demo.dir/g_hal/g_hal_int.c.obj
+ .comment       0x00000049       0x4a CMakeFiles/eeprom_demo.dir/device_drivers/at24cxx.c.obj
+ .comment       0x00000049       0x4a CMakeFiles/eeprom_demo.dir/main/eeprom_demo.c.obj
+
+.debug_info     0x00000000     0x5dd7
+ .debug_info    0x00000000     0x16dd CMakeFiles/eeprom_demo.dir/stm32_drivers/stm32_i2c.c.obj
+ .debug_info    0x000016dd      0xf76 CMakeFiles/eeprom_demo.dir/stm32_drivers/stm32_dma.c.obj
+ .debug_info    0x00002653      0x18b CMakeFiles/eeprom_demo.dir/stm32_drivers/stm32f401xc_startup.c.obj
+ .debug_info    0x000027de      0x5c1 CMakeFiles/eeprom_demo.dir/g_hal/g_hal_dma.c.obj
+ .debug_info    0x00002d9f      0xd27 CMakeFiles/eeprom_demo.dir/g_hal/g_hal_i2c.c.obj
+ .debug_info    0x00003ac6       0xcc CMakeFiles/eeprom_demo.dir/g_hal/g_hal_int.c.obj
+ .debug_info    0x00003b92      0xdae CMakeFiles/eeprom_demo.dir/device_drivers/at24cxx.c.obj
+ .debug_info    0x00004940     0x1497 CMakeFiles/eeprom_demo.dir/main/eeprom_demo.c.obj
+
+.debug_abbrev   0x00000000      0xf7b
+ .debug_abbrev  0x00000000      0x2e5 CMakeFiles/eeprom_demo.dir/stm32_drivers/stm32_i2c.c.obj
+ .debug_abbrev  0x000002e5      0x2cf CMakeFiles/eeprom_demo.dir/stm32_drivers/stm32_dma.c.obj
+ .debug_abbrev  0x000005b4       0xe6 CMakeFiles/eeprom_demo.dir/stm32_drivers/stm32f401xc_startup.c.obj
+ .debug_abbrev  0x0000069a      0x15b CMakeFiles/eeprom_demo.dir/g_hal/g_hal_dma.c.obj
+ .debug_abbrev  0x000007f5      0x1c8 CMakeFiles/eeprom_demo.dir/g_hal/g_hal_i2c.c.obj
+ .debug_abbrev  0x000009bd       0x68 CMakeFiles/eeprom_demo.dir/g_hal/g_hal_int.c.obj
+ .debug_abbrev  0x00000a25      0x1e5 CMakeFiles/eeprom_demo.dir/device_drivers/at24cxx.c.obj
+ .debug_abbrev  0x00000c0a      0x371 CMakeFiles/eeprom_demo.dir/main/eeprom_demo.c.obj
+
+.debug_aranges  0x00000000      0x488
+ .debug_aranges
+                0x00000000      0x100 CMakeFiles/eeprom_demo.dir/stm32_drivers/stm32_i2c.c.obj
+ .debug_aranges
+                0x00000100       0x90 CMakeFiles/eeprom_demo.dir/stm32_drivers/stm32_dma.c.obj
+ .debug_aranges
+                0x00000190       0x28 CMakeFiles/eeprom_demo.dir/stm32_drivers/stm32f401xc_startup.c.obj
+ .debug_aranges
+                0x000001b8       0x70 CMakeFiles/eeprom_demo.dir/g_hal/g_hal_dma.c.obj
+ .debug_aranges
+                0x00000228       0xd8 CMakeFiles/eeprom_demo.dir/g_hal/g_hal_i2c.c.obj
+ .debug_aranges
+                0x00000300       0x28 CMakeFiles/eeprom_demo.dir/g_hal/g_hal_int.c.obj
+ .debug_aranges
+                0x00000328       0x78 CMakeFiles/eeprom_demo.dir/device_drivers/at24cxx.c.obj
+ .debug_aranges
+                0x000003a0       0xe8 CMakeFiles/eeprom_demo.dir/main/eeprom_demo.c.obj
+
+.debug_ranges   0x00000000      0x408
+ .debug_ranges  0x00000000       0xf0 CMakeFiles/eeprom_demo.dir/stm32_drivers/stm32_i2c.c.obj
+ .debug_ranges  0x000000f0       0x80 CMakeFiles/eeprom_demo.dir/stm32_drivers/stm32_dma.c.obj
+ .debug_ranges  0x00000170       0x18 CMakeFiles/eeprom_demo.dir/stm32_drivers/stm32f401xc_startup.c.obj
+ .debug_ranges  0x00000188       0x60 CMakeFiles/eeprom_demo.dir/g_hal/g_hal_dma.c.obj
+ .debug_ranges  0x000001e8       0xc8 CMakeFiles/eeprom_demo.dir/g_hal/g_hal_i2c.c.obj
+ .debug_ranges  0x000002b0       0x18 CMakeFiles/eeprom_demo.dir/g_hal/g_hal_int.c.obj
+ .debug_ranges  0x000002c8       0x68 CMakeFiles/eeprom_demo.dir/device_drivers/at24cxx.c.obj
+ .debug_ranges  0x00000330       0xd8 CMakeFiles/eeprom_demo.dir/main/eeprom_demo.c.obj
+
+.debug_line     0x00000000     0x2e84
+ .debug_line    0x00000000      0xce6 CMakeFiles/eeprom_demo.dir/stm32_drivers/stm32_i2c.c.obj
+ .debug_line    0x00000ce6      0x705 CMakeFiles/eeprom_demo.dir/stm32_drivers/stm32_dma.c.obj
+ .debug_line    0x000013eb      0x1c7 CMakeFiles/eeprom_demo.dir/stm32_drivers/stm32f401xc_startup.c.obj
+ .debug_line    0x000015b2      0x25b CMakeFiles/eeprom_demo.dir/g_hal/g_hal_dma.c.obj
+ .debug_line    0x0000180d      0x454 CMakeFiles/eeprom_demo.dir/g_hal/g_hal_i2c.c.obj
+ .debug_line    0x00001c61       0xd4 CMakeFiles/eeprom_demo.dir/g_hal/g_hal_int.c.obj
+ .debug_line    0x00001d35      0x55f CMakeFiles/eeprom_demo.dir/device_drivers/at24cxx.c.obj
+ .debug_line    0x00002294      0xbf0 CMakeFiles/eeprom_demo.dir/main/eeprom_demo.c.obj
+
+.debug_str      0x00000000     0x1d23
+ .debug_str     0x00000000      0xf32 CMakeFiles/eeprom_demo.dir/stm32_drivers/stm32_i2c.c.obj
+                               0x104b (size before relaxing)
+ .debug_str     0x00000f32      0x283 CMakeFiles/eeprom_demo.dir/stm32_drivers/stm32_dma.c.obj
+                                0xc42 (size before relaxing)
+ .debug_str     0x000011b5       0xc9 CMakeFiles/eeprom_demo.dir/stm32_drivers/stm32f401xc_startup.c.obj
+                                0x235 (size before relaxing)
+ .debug_str     0x0000127e      0x1c1 CMakeFiles/eeprom_demo.dir/g_hal/g_hal_dma.c.obj
+                                0x616 (size before relaxing)
+ .debug_str     0x0000143f      0x341 CMakeFiles/eeprom_demo.dir/g_hal/g_hal_i2c.c.obj
+                                0xa00 (size before relaxing)
+ .debug_str     0x00001780       0x80 CMakeFiles/eeprom_demo.dir/g_hal/g_hal_int.c.obj
+                                0x1d8 (size before relaxing)
+ .debug_str     0x00001800      0x1ef CMakeFiles/eeprom_demo.dir/device_drivers/at24cxx.c.obj
+                                0x932 (size before relaxing)
+ .debug_str     0x000019ef      0x334 CMakeFiles/eeprom_demo.dir/main/eeprom_demo.c.obj
+                                0xbfb (size before relaxing)
+
+.debug_frame    0x00000000     0x1238
+ .debug_frame   0x00000000      0x474 CMakeFiles/eeprom_demo.dir/stm32_drivers/stm32_i2c.c.obj
+ .debug_frame   0x00000474      0x258 CMakeFiles/eeprom_demo.dir/stm32_drivers/stm32_dma.c.obj
+ .debug_frame   0x000006cc       0x4c CMakeFiles/eeprom_demo.dir/stm32_drivers/stm32f401xc_startup.c.obj
+ .debug_frame   0x00000718      0x1b0 CMakeFiles/eeprom_demo.dir/g_hal/g_hal_dma.c.obj
+ .debug_frame   0x000008c8      0x390 CMakeFiles/eeprom_demo.dir/g_hal/g_hal_i2c.c.obj
+ .debug_frame   0x00000c58       0x50 CMakeFiles/eeprom_demo.dir/g_hal/g_hal_int.c.obj
+ .debug_frame   0x00000ca8      0x1e0 CMakeFiles/eeprom_demo.dir/device_drivers/at24cxx.c.obj
+ .debug_frame   0x00000e88      0x3b0 CMakeFiles/eeprom_demo.dir/main/eeprom_demo.c.obj

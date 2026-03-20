@@ -3,7 +3,7 @@
  *  File Name: at24cxx.h
  *  Type     : Device Controller C-header
  *  Purpose  : AT24CXX - Serial EEPROM
- *  Version  : 4.1
+ *  Version  : 4.4
  * ===================================================================
  *  Description
  * 		* AT24C32 32Kb EEPROM controller for STM32F1xx.
@@ -28,9 +28,17 @@
  * 		* Renamed function arguments for clarity
  * 		* Performed housekeeping
  * 		* Fixed bug for AT24C16: word address should only send 1 byte
- *  Version/Date : v4.1  / 2026-Jan-01 / G.RUIZ
+ *  Version/Date : v4.1 / 2026-Jan-01 / G.RUIZ
  * 		* Happy new year!!
  * 		* Added non-blocking interrupt based functions
+ *  Version/Date : v4.2 / 2026-Feb-09 / G.RUIZ
+ * 		* Moved NULL definition to g_hal_def.h
+ *  Version/Date : v4.2 / 2026-Mar-01 / G.RUIZ
+ * 		* Added sequential communication tests
+ *	Version/Date : v4.3 / 2026-Mar-06 / G.RUIZ
+ *		* Added DMA-send function
+ *	Version/Date : v4.4 / 2026-Mar-06 / G.RUIZ
+ *		* Added DMA-receive function
  * ===================================================================
  */
 
@@ -45,15 +53,7 @@
 #include "g_hal.h"
 
 
-//#define USE_DYNAMIC_ALLOCATION
 
-#ifndef NULL
-	#ifdef __cplusplus
-		#define NULL	( 0	)
-	#else
-		#define NULL	( (void*) 0	)
-	#endif
-#endif
 
 
 /**
@@ -149,6 +149,20 @@ struct AT24CXX
 	ReturnType ( * read )( AT24CXX * eeprom, ReadAccessMode accessMode, uint16_t addr, uint16_t size, uint8_t * rbuffer );
 
 	/**
+	 * @brief	Read a stream of bytes to EEPROM, starting from the given address
+	 * 			The difference between read() and read_seq() is in the underlying hardware-level function;
+	 * 			In read(), it performs separate write() into read(). In read_seq(), it uses sequential read,
+	 * 			which encapsulates write() into read() in one function.
+	 * @param	eeprom - The AT24CXX handler object
+	 * @param	addr - EEPROM address
+	 * @param	size - Number of bytes to read
+	 * @param	rbuffer - Pointer to the array of bytes read from EEPROM
+	 * @return	0x01 = Success; 0x00 = Failed
+	 * 
+	 */
+	ReturnType ( * read_seq )( AT24CXX * eeprom, uint16_t addr, uint16_t size, uint8_t * rbuffer );
+
+	/**
 	 * @brief	Non-blocking function to write byte/s to EEPROM, starting from the given address.
 	 * @param	eeprom - The AT24CXX handler object
 	 * @param	addr - EEPROM address
@@ -173,12 +187,44 @@ struct AT24CXX
 	ReturnType ( * read_nb )( AT24CXX * eeprom, uint16_t size );
 
 	/**
+	 * @brief	Non-blocking function to read a stream of bytes to EEPROM, starting from the given address
+	 * 			The difference between read() and read_seq() is in the underlying hardware-level function;
+	 * 			In read(), it performs separate write() into read(). In read_seq(), it uses sequential read,
+	 * 			which encapsulates write() into read() in one function.
+	 * @param	eeprom - The AT24CXX handler object
+	 * @param	size - Number of bytes to read
+	 * @return	0x01 = PASS
+	 * @return	0x00 = FAIL
+	 */
+	ReturnType ( * read_seq_nb )( AT24CXX * eeprom, uint16_t addr, uint16_t size );
+
+	/**
 	 * @brief	Checks for the current I2C state.
 	 * @param	i2c G_HAL_I2C_Handle defined in g_hal_i2c.h
 	 * @return	0x01 = PASS (state = I2C_STATE_IDLE)
 	 * @return	0x00 = FAIL (state != I2C_STATE_IDLE)
 	 */
 	ReturnType ( * i2c_is_idle )( G_HAL_I2C_Handle * i2c );
+
+	/**
+	 * @brief	Performs an I2C-write using DMA.
+	 * @param	eeprom - The AT24CXX handler object
+	 * @param	size - Number of bytes to write
+	 * @param	wrbuffer - Pointer to the array of bytes to be written to EEPROM. Must include the EEPROM address.
+	 * @return	0x00 (FAIL)
+	 * @return	0x01 (PASS)
+	 */
+	ReturnType ( * write_dma )( AT24CXX * eeprom, uint16_t addr, uint16_t size, uint8_t * wbuffer );
+
+	/**
+	 * @brief	Performs an I2C-read using DMA.
+	 * @param	eeprom - The AT24CXX handler object
+	 * @param	size - Number of bytes to read
+	 * @return	0x00 (FAIL)
+	 * @return	0x01 (PASS)
+	 * 
+	 */
+	ReturnType ( * read_dma )( AT24CXX * eeprom, uint16_t size );
 
 	/* Internal byte buffer for interrupt/DMA-based communications. Also used as a readback buffer. */
 	uint8_t int_buffer[AT24CXX_BUFFER_ARRAY_SIZE];

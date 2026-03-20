@@ -1,0 +1,3 @@
+D:/electronics/Projects/STM32/irq/build/CMakeFiles/eeprom_demo.dir
+D:/electronics/Projects/STM32/irq/build/CMakeFiles/edit_cache.dir
+D:/electronics/Projects/STM32/irq/build/CMakeFiles/rebuild_cache.dir

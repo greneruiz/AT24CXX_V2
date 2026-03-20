@@ -3,7 +3,7 @@
  *  File Name: at24cxx.c
  *  Type     : Device Controller C-source
  *  Purpose  : AT24CXX - Serial EEPROM
- *  Version  : 2.1
+ *  Version  : 4.4
  * ===================================================================
  *  Description
  * 		* AT24C32 32Kb EEPROM controller for STM32F1xx.
@@ -25,6 +25,12 @@
  *  Version/Date : v2.1  / 2026-Jan-01 / G.RUIZ
  * 		* Happy new year!!
  * 		* Added non-blocking interrupt based functions
+ *  Version/Date : v2.2 / 2026-Mar-01 / G.RUIZ
+ * 		* Added sequential communication tests
+ *  Version/Date : v2.3 / 2026-Mar-01 / G.RUIZ
+ * 		* Added sequential communication tests
+ *	Version/Date : v4.4 / 2026-Mar-06 / G.RUIZ
+ *		* Added DMA-receeive function
  * ===================================================================
  */
 
@@ -73,6 +79,20 @@ ReturnType eeprom_write( AT24CXX * eeprom, uint16_t addr, uint16_t size, uint8_t
 ReturnType eeprom_read( AT24CXX * eeprom, ReadAccessMode accessMode, uint16_t addr, uint16_t size, uint8_t * rbuffer );
 
 /**
+ * @brief	Read a stream of bytes to EEPROM, starting from the given address
+ * 			The difference between read() and read_seq() is in the underlying hardware-level function;
+ * 			In read(), it performs separate write() into read(). In read_seq(), it uses sequential read,
+ * 			which encapsulates write() into read() in one function.
+ * @param	eeprom - The AT24CXX handler object
+ * @param	addr - EEPROM address
+ * @param	size - Number of bytes to read
+* @param	rbuffer - Pointer to the array of bytes read from EEPROM
+ * @return	0x01 = Success; 0x00 = Failed
+ * 
+ */
+ReturnType eeprom_read_seq( AT24CXX * eeprom, uint16_t addr, uint16_t size, uint8_t * rbuffer );
+	
+/**
  * @brief	Non-blocking function to write byte/s to EEPROM, starting from the given address.
  * @param	eeprom - The AT24CXX handler object
  * @param	addr - EEPROM address
@@ -94,6 +114,18 @@ ReturnType eeprom_write_nb( AT24CXX * eeprom, uint16_t addr, uint16_t size, uint
 ReturnType eeprom_read_nb( AT24CXX * eeprom, uint16_t size );
 
 /**
+ * @brief	Non-blocking function to read a stream of bytes to EEPROM, starting from the given address
+ * 			The difference between read() and read_seq() is in the underlying hardware-level function;
+ * 			In read(), it performs separate write() into read(). In read_seq(), it uses sequential read,
+ * 			which encapsulates write() into read() in one function.
+ * @param	eeprom - The AT24CXX handler object
+ * @param	size - Number of bytes to read
+ * @return	0x01 = PASS
+ * @return	0x00 = FAIL
+ */
+ReturnType eeprom_read_seq_nb( AT24CXX * eeprom, uint16_t addr, uint16_t size );
+
+/**
  * @brief	Checks for the current I2C state.
  * @param	i2c G_HAL_I2C_Handle defined in g_hal_i2c.h
  * @return	0x01 = PASS (state = I2C_STATE_IDLE)
@@ -102,6 +134,29 @@ ReturnType eeprom_read_nb( AT24CXX * eeprom, uint16_t size );
 ReturnType eeprom_check_i2c_status( G_HAL_I2C_Handle * i2c );
 
 void eeprom_send_memory_address_nb( AT24CXX * eeprom, uint16_t addr );
+
+/**
+ * @brief	Performs an I2C-write using DMA.
+ * @param	eeprom - The AT24CXX handler object
+ * @param	addr - EEPROM address
+ * @param	size - Number of bytes to write
+ * @param	wrbuffer - Pointer to the array of bytes to be written to EEPROM.
+ * @return	0x00 (FAIL)
+ * @return	0x01 (PASS)
+ */
+ReturnType eeprom_write_dma( AT24CXX * eeprom, uint16_t addr, uint16_t size, uint8_t * wbuffer );
+
+/**
+ * @brief	Performs an I2C-read using DMA.
+ * @param	eeprom - The AT24CXX handler object
+ * @param	size - Number of bytes to read
+ * @return	0x00 (FAIL)
+ * @return	0x01 (PASS)
+ * 
+ */
+ReturnType eeprom_read_dma( AT24CXX * eeprom, uint16_t size );
+
+
 
 /**
  * ===================================================================
@@ -154,10 +209,14 @@ void eeprom_send_memory_address_nb( AT24CXX * eeprom, uint16_t addr );
 		eeprom->i2cAddr = DEVICE_ID | ( devID_lsn & 0x0E );
 		eeprom->write = &eeprom_write;
 		eeprom->read = &eeprom_read;
+		eeprom->read_seq = &eeprom_read_seq;
 		eeprom->write_nb = &eeprom_write_nb;
 		eeprom->write_addr_nb = &eeprom_send_memory_address_nb;
 		eeprom->read_nb = &eeprom_read_nb;
+		eeprom->read_seq_nb = &eeprom_read_seq_nb;
 		eeprom->i2c_is_idle = &eeprom_check_i2c_status;
+		eeprom->write_dma = &eeprom_write_dma;
+		eeprom->read_dma = &eeprom_read_dma;
 
 		return PASS;
 	}
@@ -222,6 +281,34 @@ ReturnType eeprom_read( AT24CXX * eeprom, ReadAccessMode accessMode, uint16_t ad
 	return PASS;
 }
 
+
+ReturnType eeprom_read_seq( AT24CXX * eeprom, uint16_t addr, uint16_t size, uint8_t * rbuffer )
+{
+	if( eeprom == NULL )
+		return FAIL;
+
+	uint8_t _memAddr[AT24CXX_MAX_ADDR_BYTE_SIZE];
+	uint16_t _size = 0U;
+
+	/* Prepare the word address according to device model type */	
+	if( eeprom->model_type == AT24C16 )											
+	{
+		_memAddr[0] = addr & 0x00FF;
+		_size = AT24C16_ADDR_BYTE_SIZE;
+	}
+	else
+	{
+		_memAddr[0] = ( addr & 0xFF00 ) >> 8U;
+		_memAddr[1] = addr & 0x00FF;
+		_size = AT24C32_64_ADDR_BYTE_SIZE;
+	}
+	eeprom->i2c->tgtDevAddr = eeprom->i2cAddr;
+	eeprom->i2c->sequential( eeprom->i2c, _size, _memAddr, size, rbuffer );
+	
+	return PASS;
+}
+
+
 /**
  * ===================================================================
  * @brief	Function definitions - non-blocking
@@ -268,7 +355,7 @@ ReturnType eeprom_write_nb( AT24CXX * eeprom, uint16_t addr, uint16_t size, uint
 
 	eeprom->i2c->tgtDevAddr = eeprom->i2cAddr | WR_BIT;
 	eeprom->i2c->send_nb( eeprom->i2c, I2C_RESTART_DISABLED, _size, eeprom->int_buffer );
-	for( int i = 0; i < 900; i++ ){}
+//	for( int i = 0; i < 900; i++ ){}
 	return PASS;
 }
 
@@ -312,6 +399,33 @@ ReturnType eeprom_read_nb( AT24CXX * eeprom, uint16_t size )
 	return PASS;
 }
 
+ReturnType eeprom_read_seq_nb( AT24CXX * eeprom, uint16_t addr, uint16_t size )
+{
+	if( eeprom == NULL )
+		return FAIL;
+
+//	uint8_t _memAddr[AT24CXX_MAX_ADDR_BYTE_SIZE];
+	uint16_t _size = 0U;
+
+	/* Prepare the word address according to device model type */	
+	if( eeprom->model_type == AT24C16 )											
+	{
+		eeprom->int_buffer[0] = addr & 0x00FF;
+		_size = AT24C16_ADDR_BYTE_SIZE;
+	}
+	else
+	{
+		eeprom->int_buffer[0] = ( addr & 0xFF00 ) >> 8U;
+		eeprom->int_buffer[1] = addr & 0x00FF;
+		_size = AT24C32_64_ADDR_BYTE_SIZE;
+	}
+	eeprom->i2c->tgtDevAddr = eeprom->i2cAddr;
+	eeprom->i2c->sequential_nb( eeprom->i2c, _size, eeprom->int_buffer, size, eeprom->int_buffer );
+	
+	return PASS;
+}
+
+
 /**
  * @brief	Checks for the current I2C state.
  * @param	i2c G_HAL_I2C_Handle defined in g_hal_i2c.h
@@ -321,4 +435,75 @@ ReturnType eeprom_read_nb( AT24CXX * eeprom, uint16_t size )
 ReturnType eeprom_check_i2c_status( G_HAL_I2C_Handle * i2c )
 {
 	return i2c->check_irq( i2c );
+}
+
+
+/**
+ * @brief	Performs an I2C-write using DMA.
+ * @param	eeprom - The AT24CXX handler object
+ * @param	addr - EEPROM address
+ * @param	size - Number of bytes to write
+ * @param	wrbuffer - Pointer to the array of bytes to be written to EEPROM.
+ * @return	0x00 (FAIL)
+ * @return	0x01 (PASS)
+ */
+ReturnType eeprom_write_dma( AT24CXX * eeprom, uint16_t addr, uint16_t size, uint8_t * wbuffer )
+{
+	if( eeprom == NULL )
+		return FAIL;
+	
+	if( eeprom->i2c->txDMAHandle == NULL )
+		return FAIL;
+
+	uint16_t _size = 0U;
+	if( eeprom->model_type == AT24C16 )											
+	{
+		eeprom->int_buffer[0] = addr & 0x00FF;
+		_size = AT24C16_ADDR_BYTE_SIZE + size;
+
+		for( uint16_t i = 0U; i < size; i++ )
+		{
+			eeprom->int_buffer[i + 1] = wbuffer[i];	/// TODO: We may have to put a mutex for this buffer...
+		}
+	}
+	else
+	{
+		eeprom->int_buffer[0] = ( addr & 0xFF00 ) >> 8U;
+		eeprom->int_buffer[1] = addr & 0x00FF;
+		_size = AT24C32_64_ADDR_BYTE_SIZE + size;
+
+		for( uint16_t i = 0U; i < size; i++ )
+		{
+			eeprom->int_buffer[i + 2] = wbuffer[i];
+		}
+	}	
+
+	eeprom->i2c->tgtDevAddr = eeprom->i2cAddr | WR_BIT;
+	eeprom->i2c->send_dma( eeprom->i2c, _size, eeprom->int_buffer, G_HAL_PRIORITY_HIGH );
+
+
+	return PASS;
+}
+
+
+/**
+ * @brief	Performs an I2C-read using DMA.
+ * @param	eeprom - The AT24CXX handler object
+ * @param	size - Number of bytes to read
+ * @return	0x00 (FAIL)
+ * @return	0x01 (PASS)
+ * 
+ */
+ReturnType eeprom_read_dma( AT24CXX * eeprom, uint16_t size )
+{
+	if( eeprom == NULL )
+		return FAIL;
+
+	if( eeprom->i2c->rxDMAHandle == NULL )
+		return FAIL;
+
+	eeprom->i2c->tgtDevAddr = eeprom->i2cAddr | RD_BIT;
+	eeprom->i2c->receive_dma( eeprom->i2c, size, eeprom->int_buffer, G_HAL_PRIORITY_HIGH );
+
+	return PASS;
 }

@@ -19,7 +19,7 @@
 			],
 			"runToEntryPoint": "main",
 			"showDevDebugOutput": "raw",
-			"svdPath": "${workspaceRoot}/core_stm32",
+			"svdPath": "${workspaceRoot}/core_stm32/",
 			"svdFile": "STM32F401.svd",
 			"liveWatch":
 			{
